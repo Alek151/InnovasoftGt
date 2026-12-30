@@ -210,6 +210,11 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -.02em; }
 .fc-wire { width: 18px; height: 2px; background: repeating-linear-gradient(90deg, var(--teal) 0 4px, transparent 4px 7px); background-size: 14px 2px; animation: wire 1s linear infinite; }
 @keyframes wire { to { background-position: 14px 0; } }
 
+.product-nexo { margin-top: 20px; }
+.product-nexo::after { background: radial-gradient(#bbf7d0, transparent 68%); }
+.product-nexo .product-badge { color: #0f6b4a; background: #dcfce7; }
+.nexo-shot { position: relative; z-index: 1; display: block; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); }
+.nexo-shot img { width: 100%; }
 .product-mini { margin-top: 20px; display: flex; align-items: center; justify-content: space-between; gap: 28px; background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 30px 36px; }
 .product-mini h3 { font-size: 24px; margin: 12px 0 6px; }
 .product-mini p { color: var(--muted); max-width: 720px; }
