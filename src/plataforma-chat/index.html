@@ -215,7 +215,7 @@
               <li>Los costos de plantillas y mensajes de Meta se cobran aparte, según la tarifa vigente de Meta.</li>
               <li>El desarrollo a la medida y la disponibilidad de la API en tu CRM se cotizan por horas (USD 60/hora) según el alcance.</li>
             </ul>
-            <p class="terms-cta">¿Necesitas algo distinto? <b>Precios a tu medida:</b> escríbenos a <a href="mailto:contacto@innovasoftgt.com?subject=Plataforma%20Chat%20-%20Cotizaci%C3%B3n">contacto@innovasoftgt.com</a>.</p>
+            <p class="terms-cta">¿Necesitas algo distinto? <b>Precios a tu medida:</b> <a href="#contacto">pide una cotización</a>.</p>
           </div>
         </div>
       </section>
@@ -254,15 +254,26 @@
             <div>
               <p class="eyebrow light">Contacto</p>
               <h2 id="contact-title">¿Lo quieres en tu empresa?</h2>
-              <p>Te ayudamos a conectar tu número de WhatsApp Business, diseñar tus bots e integrarlo con tu CRM. Escríbenos y te contamos cómo empezar.</p>
-              <a class="button light" href="mailto:contacto@innovasoftgt.com?subject=Plataforma%20Chat%20-%20WhatsApp%20Business">Solicitar información</a>
+              <p>Te ayudamos a conectar tu número de WhatsApp Business, diseñar tus bots e integrarlo con tu CRM. Déjanos tus datos y te contamos cómo empezar.</p>
+              <address class="contact-card">
+                <strong>INNOVASOFT GT</strong>
+                <span>Desarrollo de software empresarial</span>
+                <span>Guatemala</span>
+                <a href="mailto:contacto@innovasoftgt.com">contacto@innovasoftgt.com</a>
+              </address>
             </div>
-            <address class="contact-card">
-              <strong>INNOVASOFT GT</strong>
-              <span>Desarrollo de software empresarial</span>
-              <span>Guatemala</span>
-              <a href="mailto:contacto@innovasoftgt.com">contacto@innovasoftgt.com</a>
-            </address>
+            <form class="contact-form" data-contact-form method="post" action="/api/contacto">
+              <label><span>Nombre</span><input name="nombre" type="text" autocomplete="name" minlength="2" maxlength="100" required></label>
+              <label><span>Empresa (opcional)</span><input name="empresa" type="text" autocomplete="organization" maxlength="120"></label>
+              <label><span>Correo</span><input name="correo" type="email" autocomplete="email" maxlength="160" required></label>
+              <label><span>Teléfono (opcional)</span><input name="telefono" type="tel" autocomplete="tel" maxlength="30"></label>
+              <label class="wide"><span>Me interesa</span><select name="interes"><option value="Software a la medida">Software a la medida</option><option value="Nexo">Nexo</option><option value="Plataforma Chat" selected>Plataforma Chat</option><option value="Otro">Otro</option></select></label>
+              <label class="wide"><span>¿Qué necesitas?</span><textarea name="mensaje" rows="4" minlength="5" maxlength="3000" required></textarea></label>
+              <label class="form-trap" aria-hidden="true">No llenar<input name="sitio_web" type="text" tabindex="-1" autocomplete="off"></label>
+              <button class="button primary wide" type="submit">Enviar solicitud</button>
+              <p class="form-status wide" data-form-status role="status"></p>
+              <p class="form-note wide">Usaremos tus datos solo para responder a esta solicitud.</p>
+            </form>
           </div>
         </div>
       </section>
@@ -292,7 +303,7 @@
         <div class="footer-col">
           <h3>Contacto</h3>
           <span>Guatemala</span>
-          <a href="mailto:contacto@innovasoftgt.com">Cotizar un proyecto</a>
+          <a href="#contacto">Cotizar un proyecto</a>
         </div>
         <p class="copy">&copy; <span data-year>2026</span> INNOVASOFT GT · Todos los derechos reservados.</p>
       </div>
@@ -300,5 +311,6 @@
 
     <a class="back-top" href="#contenido" data-back-top aria-label="Volver arriba">↑</a>
     <script src="./chat.js" defer></script>
+    <script src="/contacto.js" defer></script>
   </body>
 </html>
