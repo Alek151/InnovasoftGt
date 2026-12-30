@@ -1,4 +1,4 @@
-import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, rmSync } from "node:fs";
 import { join } from "node:path";
 
 const root = process.cwd();
@@ -17,15 +17,6 @@ mkdirSync(client, { recursive: true });
 mkdirSync(server, { recursive: true });
 cpSync(source, client, { recursive: true });
 
-writeFileSync(
-  join(server, "index.js"),
-  `export default {
-  async fetch(request, env) {
-    return env.ASSETS.fetch(request);
-  }
-};
-`,
-  "utf8"
-);
+cpSync(join(root, "server", "index.js"), join(server, "index.js"));
 
 console.log("Build exitoso: archivos publicados en dist/client y Worker generado en dist/server.");

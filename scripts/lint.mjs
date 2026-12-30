@@ -6,6 +6,8 @@ const requiredFiles = [
   "src/index.html",
   "src/styles.css",
   "src/main.js",
+  "src/contacto.js",
+  "server/index.js",
   "src/assets/logo-innovasoftgt.svg",
   "src/robots.txt",
   "src/sitemap.xml"

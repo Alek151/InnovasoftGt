@@ -86,7 +86,7 @@
             <button type="button" data-lang-option="es" aria-pressed="true">ES</button>
             <button type="button" data-lang-option="en" aria-pressed="false">EN</button>
           </div>
-          <a class="nav-cta" href="mailto:contacto@innovasoftgt.com" data-i18n="navCta">Cotizar proyecto</a>
+          <a class="nav-cta" href="#contacto" data-i18n="navCta">Cotizar proyecto</a>
         </nav>
       </div>
     </header>
@@ -105,7 +105,7 @@
             <h1 id="hero-title"><span data-i18n="heroTitlePre">Software que</span> <span class="rotator" data-rotator aria-hidden="false"><span class="grad" data-rotator-word>ordena</span></span><br><span data-i18n="heroTitlePost">tu operación.</span></h1>
             <p class="hero-lead" data-i18n="heroLead">Desarrollamos plataformas, integraciones y automatizaciones para empresas que necesitan operar con más control, menos trabajo manual y datos confiables.</p>
             <div class="hero-actions">
-              <a class="button primary" href="mailto:contacto@innovasoftgt.com" data-i18n="heroPrimary">Hablar de mi proyecto</a>
+              <a class="button primary" href="#contacto" data-i18n="heroPrimary">Hablar de mi proyecto</a>
               <a class="button ghost" href="#productos" data-i18n="heroSecondary">Ver productos</a>
             </div>
             <div class="proof-row" aria-label="Capacidades principales">
@@ -253,6 +253,26 @@
             </div>
           </article>
 
+          <article class="product-feature product-nexo" aria-labelledby="nexo-title">
+            <div class="product-copy">
+              <span class="product-badge" data-i18n="nexoBadge">Comunicación interna</span>
+              <h3 id="nexo-title">Nexo</h3>
+              <p data-i18n="nexoText">El chat interno de tu empresa: canales, mensajes, archivos, tareas y avisos oficiales en un solo lugar, con tu logo y tus colores.</p>
+              <ul class="check-list">
+                <li data-i18n="nexoF1">Canales, mensajes directos, hilos y encuestas</li>
+                <li data-i18n="nexoF2">Avisos con confirmación de lectura</li>
+                <li data-i18n="nexoF3">Tareas y documentos en cada canal</li>
+                <li data-i18n="nexoF4">Verificación en dos pasos y archivos cifrados</li>
+              </ul>
+              <p class="product-price"><span data-i18n="nexoPrice">USD 8 al mes por usuario activo · Implementación USD 1,000 · Descuento para equipos grandes</span></p>
+              <div class="product-actions">
+                <a class="button primary" href="/nexo/" data-i18n="nexoCta">Conocer Nexo</a>
+                <a class="button ghost" href="#contacto" data-interes="Nexo" data-i18n="nexoAsk">Solicitar Nexo</a>
+              </div>
+            </div>
+            <div class="nexo-shot"><img src="./nexo/nexo-web.webp" width="1600" height="1000" alt="Pantalla de Nexo con canales y mensajes de un equipo" loading="lazy"></div>
+          </article>
+
           <article class="product-mini" id="iniciativas" aria-labelledby="initiatives-title">
             <div>
               <span class="product-badge alt" data-i18n="initiativeEyebrow">Innovación propia</span>
@@ -343,15 +363,26 @@
             <div>
               <p class="eyebrow light" data-i18n="contactEyebrow">Contacto</p>
               <h2 id="contact-title" data-i18n="contactTitle">Cuéntanos qué proceso necesitas ordenar o automatizar.</h2>
-              <p data-i18n="contactText">Escribe con una breve descripción del sistema, proceso, integración o idea que quieres desarrollar. Podemos ayudarte a definir una ruta realista.</p>
-              <a class="button light" href="mailto:contacto@innovasoftgt.com" data-i18n="contactCta">Escribir a contacto@innovasoftgt.com</a>
+              <p data-i18n="contactText">Llena el formulario con una breve descripción del sistema, proceso, integración o idea que quieres desarrollar. Podemos ayudarte a definir una ruta realista.</p>
+              <address class="contact-card">
+                <strong>INNOVASOFT GT</strong>
+                <span data-i18n="contactRole">Desarrollo de software empresarial</span>
+                <span>Guatemala</span>
+                <a href="mailto:contacto@innovasoftgt.com">contacto@innovasoftgt.com</a>
+              </address>
             </div>
-            <address class="contact-card">
-              <strong>INNOVASOFT GT</strong>
-              <span data-i18n="contactRole">Desarrollo de software empresarial</span>
-              <span>Guatemala</span>
-              <a href="mailto:contacto@innovasoftgt.com">contacto@innovasoftgt.com</a>
-            </address>
+            <form class="contact-form" data-contact-form method="post" action="/api/contacto">
+              <label><span data-i18n="formName">Nombre</span><input name="nombre" type="text" autocomplete="name" minlength="2" maxlength="100" required></label>
+              <label><span data-i18n="formCompany">Empresa (opcional)</span><input name="empresa" type="text" autocomplete="organization" maxlength="120"></label>
+              <label><span data-i18n="formEmail">Correo</span><input name="correo" type="email" autocomplete="email" maxlength="160" required></label>
+              <label><span data-i18n="formPhone">Teléfono (opcional)</span><input name="telefono" type="tel" autocomplete="tel" maxlength="30"></label>
+              <label class="wide"><span data-i18n="formInterest">Me interesa</span><select name="interes"><option value="Software a la medida" selected data-i18n="formCustom">Software a la medida</option><option value="Nexo">Nexo</option><option value="Plataforma Chat">Plataforma Chat</option><option value="Otro" data-i18n="formOther">Otro</option></select></label>
+              <label class="wide"><span data-i18n="formMessage">¿Qué necesitas?</span><textarea name="mensaje" rows="4" minlength="5" maxlength="3000" required></textarea></label>
+              <label class="form-trap" aria-hidden="true">No llenar<input name="sitio_web" type="text" tabindex="-1" autocomplete="off"></label>
+              <button class="button primary wide" type="submit" data-i18n="formSend">Enviar solicitud</button>
+              <p class="form-status wide" data-form-status role="status"></p>
+              <p class="form-note wide" data-i18n="formNote">Usaremos tus datos solo para responder a esta solicitud.</p>
+            </form>
           </div>
         </div>
       </section>
@@ -379,12 +410,13 @@
           <a href="/plataforma-chat/">Plataforma Chat</a>
           <a href="/plataforma-chat/#precios" data-i18n="chatPriceLink">Precios de Plataforma Chat</a>
           <a href="/plataforma-chat/api/" data-i18n="chatDocs">Documentación de la API</a>
+          <a href="/nexo/">Nexo</a>
           <a href="https://nomada.innovasoftgt.com" target="_blank" rel="noopener noreferrer">Nómada</a>
         </nav>
         <div class="footer-col">
           <h3 data-i18n="footerContact">Contacto</h3>
           <span>Guatemala</span>
-          <a href="mailto:contacto@innovasoftgt.com" data-i18n="footerQuote">Cotizar un proyecto</a>
+          <a href="#contacto" data-i18n="footerQuote">Cotizar un proyecto</a>
         </div>
         <p class="copy">&copy; <span data-year>2026</span> INNOVASOFT GT · <span data-i18n="footerRights">Todos los derechos reservados.</span></p>
       </div>
@@ -393,5 +425,6 @@
     <a class="back-top" href="#inicio" data-back-top aria-label="Volver arriba" data-i18n-aria-label="backTop">↑</a>
 
     <script src="./main.js" defer></script>
+    <script src="./contacto.js" defer></script>
   </body>
 </html>
