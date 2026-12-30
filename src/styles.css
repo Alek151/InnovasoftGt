@@ -211,6 +211,7 @@ h1, h2, h3 { line-height: 1.12; letter-spacing: -.02em; }
 @keyframes wire { to { background-position: 14px 0; } }
 
 .product-nexo { margin-top: 20px; }
+#nexo-title { scroll-margin-top: 130px; }
 .product-nexo::after { background: radial-gradient(#bbf7d0, transparent 68%); }
 .product-nexo .product-badge { color: #0f6b4a; background: #dcfce7; }
 .nexo-shot { position: relative; z-index: 1; display: block; border-radius: 16px; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); }
